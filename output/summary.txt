@@ -94,6 +94,11 @@ Required miss rate by number of tags emitted:
   3 tags (14 JDs): missed 9/44 required
   4+ tags (30 JDs): missed 7/115 required
 
+Under-tagging: tags emitted vs skills the ad asks for (required + nice):
+  fewer tags vs skills: 29 ads, required missed 24/101 = 23.8%, wrong tags 8
+  equal tags vs skills: 11 ads, required missed 1/40 = 2.5%, wrong tags 7
+  more  tags vs skills: 10 ads, required missed 0/36 = 0.0%, wrong tags 13
+
 Required miss rate by position in the required list:
   first: 7/50
   middle: 11/77

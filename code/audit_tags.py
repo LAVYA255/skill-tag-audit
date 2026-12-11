@@ -280,6 +280,17 @@ for k in sorted(bucket):
     jds = sum(1 for r in jd_rows if str(r["n_tags"] if r["n_tags"] <= 3 else "4+") == k)
     P(f"  {k} tags ({jds} JDs): missed {a}/{b} required")
 P("")
+P("Under-tagging: tags emitted vs skills the ad asks for (required + nice):")
+cmp_ = defaultdict(lambda: [0, 0, 0, 0])  # ads, required missed, required total, wrong tags
+for r in jd_rows:
+    g = r["n_gold_required"] + r["n_gold_nice"]
+    k = "fewer" if r["n_tags"] < g else ("equal" if r["n_tags"] == g else "more")
+    x = cmp_[k]
+    x[0] += 1; x[1] += r["n_missing_required"]; x[2] += r["n_gold_required"]; x[3] += r["n_wrong"]
+for k in ("fewer", "equal", "more"):
+    a, m, t, w = cmp_[k]
+    P(f"  {k:5s} tags vs skills: {a} ads, required missed {m}/{t} = {100*m/t:.1f}%, wrong tags {w}")
+P("")
 P("Required miss rate by position in the required list:")
 pos = defaultdict(lambda: [0, 0])
 for g in req:

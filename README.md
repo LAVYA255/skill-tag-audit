@@ -18,4 +18,4 @@ Start with `WRITEUP.pdf`. It covers the check, a worked example, the numbers, th
 
 **Data:** `data/` holds the two input files, unchanged.
 
-**Tool use:** I used Claude (Anthropic) throughout. It wrote both scripts, the write-up and this README. It built the labels by parsing each ad's two skill sentences, not by asking a model to tag. It then checked them with a second, independent search and read all 50 rows by hand. I set the task and asked for the second check, a plainer rewrite and the worked example.
+**Tool use:** Claude (Anthropic) wrote both scripts, the write-up and this README, and did the row-by-row check of the 50 labelled rows. The labels come from parsing each ad's two skill sentences, not from a model tagging. My part: I set the task, reviewed each draft, and directed the changes: a second, independent check of the labels, plainer wording, the worked example, and splitting the misses by tag count, which exposed the under-tagging.
