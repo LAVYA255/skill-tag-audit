@@ -54,12 +54,12 @@ while i < len(lines):
     i += 1
 
 css = """
-@page { size: A4; margin: 11mm 13mm; }
-body { font-family: 'Segoe UI', Arial, sans-serif; font-size: 8.3pt; line-height: 1.32; color: #111; }
+@page { size: A4; margin: 8mm 11mm; }
+body { font-family: 'Segoe UI', Arial, sans-serif; font-size: 8pt; line-height: 1.22; color: #111; }
 h1 { font-size: 12.5pt; margin: 0 0 3px; }
-h2 { font-size: 9.6pt; margin: 7px 0 2px; border-bottom: 1px solid #ccc; }
-p { margin: 2px 0 3px; }
-ol, ul { margin: 2px 0; padding-left: 16px; } li { margin-bottom: 2px; }
+h2 { font-size: 9.4pt; margin: 5px 0 2px; border-bottom: 1px solid #ccc; }
+p { margin: 1px 0 2px; }
+ol, ul { margin: 2px 0; padding-left: 16px; } li { margin-bottom: 1px; }
 table { border-collapse: collapse; margin: 3px 0; }
 th, td { border: 1px solid #bbb; padding: 1px 6px; text-align: left; }
 th { background: #eee; }
