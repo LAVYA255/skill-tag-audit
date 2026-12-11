@@ -1,0 +1,228 @@
+jd_id,title,skill,tier,position_in_list,list_length,tagged,tagged_as
+JD001,Data Analyst Intern,Python,required,1,3,yes,Python
+JD001,Data Analyst Intern,Statistics,required,2,3,yes,Statistics
+JD001,Data Analyst Intern,Microsoft Excel,required,3,3,yes,Microsoft Excel
+JD001,Data Analyst Intern,Data Cleaning,nice,1,1,no,
+JD002,Frontend Developer Intern,React,required,1,4,no,
+JD002,Frontend Developer Intern,TypeScript,required,2,4,yes,TypeScript
+JD002,Frontend Developer Intern,CSS,required,3,4,yes,CSS
+JD002,Frontend Developer Intern,JavaScript,required,4,4,yes,JavaScript
+JD002,Frontend Developer Intern,HTML,nice,1,1,no,
+JD003,Backend Developer Intern,Docker,required,1,5,yes,Docker
+JD003,Backend Developer Intern,REST APIs,required,2,5,yes,REST APIs
+JD003,Backend Developer Intern,PostgreSQL,required,3,5,yes,PostgreSQL
+JD003,Backend Developer Intern,Node.js,required,4,5,yes,Node
+JD003,Backend Developer Intern,Git,required,5,5,no,
+JD003,Backend Developer Intern,Python,nice,1,1,no,
+JD004,Content Writer Intern,Content Writing,required,1,3,yes,Content Writing
+JD004,Content Writer Intern,Research,required,2,3,yes,Research
+JD004,Content Writer Intern,WordPress,required,3,3,yes,WordPress
+JD004,Content Writer Intern,SEO,nice,1,1,yes,SEO
+JD005,Marketing Intern,Canva,required,1,4,yes,Canva
+JD005,Marketing Intern,Email Marketing,required,2,4,yes,Email Marketing
+JD005,Marketing Intern,Copywriting,required,3,4,yes,Copywriting
+JD005,Marketing Intern,Google Analytics,required,4,4,yes,Google Analytics
+JD005,Marketing Intern,Social Media Marketing,nice,1,1,yes,Social Media Marketing
+JD006,UI/UX Design Intern,Wireframing,required,1,4,yes,Wireframing
+JD006,UI/UX Design Intern,User Research,required,2,4,yes,User Research
+JD006,UI/UX Design Intern,Figma,required,3,4,yes,Figma
+JD006,UI/UX Design Intern,Design Systems,required,4,4,yes,Design Systems
+JD006,UI/UX Design Intern,Prototyping,nice,1,1,no,
+JD007,Finance Intern,Financial Modelling,required,1,4,yes,Financial Modeling
+JD007,Finance Intern,Microsoft Excel,required,2,4,yes,Microsoft Excel
+JD007,Finance Intern,Accounting,required,3,4,yes,Accounting
+JD007,Finance Intern,GST,required,4,4,yes,GST
+JD007,Finance Intern,Tally,nice,1,1,no,
+JD008,Machine Learning Intern,PyTorch,required,1,5,yes,PyTorch
+JD008,Machine Learning Intern,Python,required,2,5,yes,Python
+JD008,Machine Learning Intern,SQL,required,3,5,yes,SQL
+JD008,Machine Learning Intern,Machine Learning,required,4,5,no,
+JD008,Machine Learning Intern,Statistics,required,5,5,yes,Statistics
+JD008,Machine Learning Intern,Pandas,nice,1,1,no,
+JD009,Customer Support Intern,Customer Support,required,1,3,yes,Customer Support
+JD009,Customer Support Intern,Microsoft Excel,required,2,3,no,
+JD009,Customer Support Intern,Written English,required,3,3,yes,Written English
+JD009,Customer Support Intern,Zendesk,nice,1,1,yes,Zendesk
+JD010,HR Intern,Recruiting,required,1,3,yes,Recruiting
+JD010,HR Intern,Interviewing,required,2,3,no,
+JD010,HR Intern,HR Operations,required,3,3,no,
+JD010,HR Intern,Microsoft Excel,nice,1,1,no,
+JD011,Data Analyst Intern,Data Cleaning,required,1,5,yes,Data Cleaning
+JD011,Data Analyst Intern,SQL,required,2,5,yes,SQL
+JD011,Data Analyst Intern,Tableau,required,3,5,yes,Tableau
+JD011,Data Analyst Intern,Microsoft Excel,required,4,5,yes,Microsoft Excel
+JD011,Data Analyst Intern,Power BI,required,5,5,yes,Power BI
+JD011,Data Analyst Intern,Python,nice,1,1,yes,Python
+JD012,Frontend Developer Intern,CSS,required,1,3,yes,CSS
+JD012,Frontend Developer Intern,TypeScript,required,2,3,yes,TypeScript
+JD012,Frontend Developer Intern,Git,required,3,3,yes,Git
+JD012,Frontend Developer Intern,HTML,nice,1,1,no,
+JD013,Backend Developer Intern,Node.js,required,1,3,yes,Node
+JD013,Backend Developer Intern,PostgreSQL,required,2,3,no,
+JD013,Backend Developer Intern,Python,required,3,3,yes,Python
+JD013,Backend Developer Intern,Docker,nice,1,1,no,
+JD014,Content Writer Intern,Research,required,1,3,yes,Research
+JD014,Content Writer Intern,SEO,required,2,3,yes,SEO
+JD014,Content Writer Intern,Content Writing,required,3,3,no,
+JD014,Content Writer Intern,WordPress,nice,1,1,no,
+JD015,Marketing Intern,Email Marketing,required,1,4,yes,Email Marketing
+JD015,Marketing Intern,Copywriting,required,2,4,yes,Copywriting
+JD015,Marketing Intern,Google Analytics,required,3,4,yes,Google Analytics
+JD015,Marketing Intern,Canva,required,4,4,no,
+JD015,Marketing Intern,Social Media Marketing,nice,1,1,no,
+JD016,UI/UX Design Intern,Prototyping,required,1,3,yes,Prototyping
+JD016,UI/UX Design Intern,Figma,required,2,3,no,
+JD016,UI/UX Design Intern,Design Systems,required,3,3,yes,Design Systems
+JD016,UI/UX Design Intern,Wireframing,nice,1,1,no,
+JD017,Finance Intern,Tally,required,1,3,yes,Tally
+JD017,Finance Intern,Accounting,required,2,3,yes,Accounting
+JD017,Finance Intern,Financial Modelling,required,3,3,yes,Financial Modeling
+JD017,Finance Intern,GST,nice,1,1,no,
+JD018,Machine Learning Intern,Machine Learning,required,1,4,yes,Machine Learning
+JD018,Machine Learning Intern,Pandas,required,2,4,yes,Pandas
+JD018,Machine Learning Intern,SQL,required,3,4,yes,SQL
+JD018,Machine Learning Intern,PyTorch,required,4,4,yes,PyTorch
+JD018,Machine Learning Intern,Statistics,nice,1,1,no,
+JD019,Customer Support Intern,Microsoft Excel,required,1,3,yes,Microsoft Excel
+JD019,Customer Support Intern,Customer Support,required,2,3,yes,Customer Support
+JD019,Customer Support Intern,Written English,required,3,3,no,
+JD019,Customer Support Intern,Zendesk,nice,1,1,no,
+JD020,HR Intern,Recruiting,required,1,3,yes,Recruiting
+JD020,HR Intern,Microsoft Excel,required,2,3,yes,Excel
+JD020,HR Intern,Interviewing,required,3,3,yes,Interviewing
+JD020,HR Intern,HR Operations,nice,1,1,no,
+JD021,Data Analyst Intern,SQL,required,1,4,yes,SQL
+JD021,Data Analyst Intern,Tableau,required,2,4,yes,Tableau
+JD021,Data Analyst Intern,Data Cleaning,required,3,4,yes,Data Cleaning
+JD021,Data Analyst Intern,Statistics,required,4,4,yes,Statistics
+JD021,Data Analyst Intern,Python,nice,1,1,no,
+JD022,Frontend Developer Intern,TypeScript,required,1,5,yes,TypeScript
+JD022,Frontend Developer Intern,CSS,required,2,5,yes,CSS
+JD022,Frontend Developer Intern,React,required,3,5,yes,React
+JD022,Frontend Developer Intern,HTML,required,4,5,no,
+JD022,Frontend Developer Intern,JavaScript,required,5,5,yes,JS
+JD022,Frontend Developer Intern,Git,nice,1,1,yes,Git
+JD023,Backend Developer Intern,Python,required,1,4,yes,Python
+JD023,Backend Developer Intern,Docker,required,2,4,yes,Docker
+JD023,Backend Developer Intern,Node.js,required,3,4,yes,Node
+JD023,Backend Developer Intern,REST APIs,required,4,4,yes,API
+JD023,Backend Developer Intern,PostgreSQL,nice,1,1,yes,PostgreSQL
+JD024,Content Writer Intern,WordPress,required,1,3,yes,WordPress
+JD024,Content Writer Intern,Copy Editing,required,2,3,yes,Copy Editing
+JD024,Content Writer Intern,SEO,required,3,3,yes,SEO
+JD024,Content Writer Intern,Research,nice,1,1,no,
+JD025,Marketing Intern,Canva,required,1,3,yes,Canva
+JD025,Marketing Intern,Google Analytics,required,2,3,yes,Google Analytics
+JD025,Marketing Intern,Email Marketing,required,3,3,yes,Email Marketing
+JD025,Marketing Intern,Social Media Marketing,nice,1,1,no,
+JD026,UI/UX Design Intern,Wireframing,required,1,3,yes,Wireframing
+JD026,UI/UX Design Intern,Design Systems,required,2,3,yes,Design Systems
+JD026,UI/UX Design Intern,Figma,required,3,3,yes,Figma
+JD026,UI/UX Design Intern,Prototyping,nice,1,1,no,
+JD027,Finance Intern,GST,required,1,4,no,
+JD027,Finance Intern,Accounting,required,2,4,no,
+JD027,Finance Intern,Tally,required,3,4,yes,Tally
+JD027,Finance Intern,Financial Modelling,required,4,4,yes,Financial Modeling
+JD027,Finance Intern,Microsoft Excel,nice,1,1,no,
+JD028,Machine Learning Intern,Machine Learning,required,1,3,no,
+JD028,Machine Learning Intern,Pandas,required,2,3,yes,Pandas
+JD028,Machine Learning Intern,PyTorch,required,3,3,yes,PyTorch
+JD028,Machine Learning Intern,Python,nice,1,1,yes,Python
+JD029,Customer Support Intern,Microsoft Excel,required,1,3,yes,Microsoft Excel
+JD029,Customer Support Intern,Written English,required,2,3,yes,Written English
+JD029,Customer Support Intern,Zendesk,required,3,3,no,
+JD029,Customer Support Intern,Customer Support,nice,1,1,yes,Customer Support
+JD030,HR Intern,Microsoft Excel,required,1,3,yes,Excel
+JD030,HR Intern,HR Operations,required,2,3,yes,HR Operations
+JD030,HR Intern,Recruiting,required,3,3,yes,Recruiting
+JD030,HR Intern,Interviewing,nice,1,1,no,
+JD031,Data Analyst Intern,Data Cleaning,required,1,4,yes,Data Cleaning
+JD031,Data Analyst Intern,Microsoft Excel,required,2,4,yes,Excel
+JD031,Data Analyst Intern,Python,required,3,4,yes,Python
+JD031,Data Analyst Intern,Statistics,required,4,4,yes,Statistics
+JD031,Data Analyst Intern,SQL,nice,1,1,no,
+JD032,Frontend Developer Intern,React,required,1,4,yes,React
+JD032,Frontend Developer Intern,HTML,required,2,4,yes,HTML
+JD032,Frontend Developer Intern,JavaScript,required,3,4,yes,JavaScript
+JD032,Frontend Developer Intern,Git,required,4,4,yes,Git
+JD032,Frontend Developer Intern,CSS,nice,1,1,no,
+JD033,Backend Developer Intern,Python,required,1,4,yes,Python
+JD033,Backend Developer Intern,Node.js,required,2,4,yes,Node.js
+JD033,Backend Developer Intern,PostgreSQL,required,3,4,yes,Postgres
+JD033,Backend Developer Intern,Git,required,4,4,yes,Git
+JD033,Backend Developer Intern,REST APIs,nice,1,1,no,
+JD034,Content Writer Intern,WordPress,required,1,3,yes,WordPress
+JD034,Content Writer Intern,Research,required,2,3,yes,Research
+JD034,Content Writer Intern,Content Writing,required,3,3,yes,Content Writing
+JD034,Content Writer Intern,SEO,nice,1,1,yes,SEO
+JD035,Marketing Intern,Email Marketing,required,1,4,yes,Email Marketing
+JD035,Marketing Intern,Google Analytics,required,2,4,yes,Google Analytics
+JD035,Marketing Intern,Copywriting,required,3,4,yes,Copywriting
+JD035,Marketing Intern,Canva,required,4,4,yes,Canva
+JD035,Marketing Intern,Social Media Marketing,nice,1,1,yes,Social Media Marketing
+JD036,UI/UX Design Intern,User Research,required,1,3,yes,User Research
+JD036,UI/UX Design Intern,Figma,required,2,3,yes,Figma
+JD036,UI/UX Design Intern,Wireframing,required,3,3,yes,Wireframing
+JD036,UI/UX Design Intern,Design Systems,nice,1,1,no,
+JD037,Finance Intern,Financial Modelling,required,1,3,yes,Financial Modelling
+JD037,Finance Intern,Tally,required,2,3,yes,Tally
+JD037,Finance Intern,Accounting,required,3,3,yes,Accounting
+JD037,Finance Intern,GST,nice,1,1,no,
+JD038,Machine Learning Intern,Pandas,required,1,5,yes,Pandas
+JD038,Machine Learning Intern,SQL,required,2,5,yes,SQL
+JD038,Machine Learning Intern,Python,required,3,5,yes,Python
+JD038,Machine Learning Intern,PyTorch,required,4,5,yes,PyTorch
+JD038,Machine Learning Intern,Statistics,required,5,5,yes,Statistics
+JD038,Machine Learning Intern,Machine Learning,nice,1,1,yes,Machine Learning
+JD039,Customer Support Intern,Microsoft Excel,required,1,3,yes,Microsoft Excel
+JD039,Customer Support Intern,Customer Support,required,2,3,yes,Customer Support
+JD039,Customer Support Intern,Written English,required,3,3,yes,Written English
+JD039,Customer Support Intern,Zendesk,nice,1,1,yes,Zendesk
+JD040,HR Intern,Recruiting,required,1,3,yes,Recruiting
+JD040,HR Intern,Interviewing,required,2,3,yes,Interviewing
+JD040,HR Intern,Microsoft Excel,required,3,3,yes,Microsoft Excel
+JD040,HR Intern,HR Operations,nice,1,1,yes,HR Operations
+JD041,Data Analyst Intern,Power BI,required,1,3,no,
+JD041,Data Analyst Intern,Data Cleaning,required,2,3,yes,Data Cleaning
+JD041,Data Analyst Intern,Microsoft Excel,required,3,3,yes,Microsoft Excel
+JD041,Data Analyst Intern,SQL,nice,1,1,no,
+JD042,Frontend Developer Intern,JavaScript,required,1,3,yes,JavaScript
+JD042,Frontend Developer Intern,React,required,2,3,yes,React
+JD042,Frontend Developer Intern,Git,required,3,3,yes,Git
+JD042,Frontend Developer Intern,CSS,nice,1,1,no,
+JD043,Backend Developer Intern,REST APIs,required,1,3,no,
+JD043,Backend Developer Intern,PostgreSQL,required,2,3,no,
+JD043,Backend Developer Intern,Node.js,required,3,3,yes,Node
+JD043,Backend Developer Intern,Git,nice,1,1,yes,Git
+JD044,Content Writer Intern,SEO,required,1,3,yes,SEO
+JD044,Content Writer Intern,Content Writing,required,2,3,yes,Content Writing
+JD044,Content Writer Intern,Copy Editing,required,3,3,no,
+JD044,Content Writer Intern,Research,nice,1,1,yes,Research
+JD045,Marketing Intern,Copywriting,required,1,3,no,
+JD045,Marketing Intern,Email Marketing,required,2,3,yes,Email Marketing
+JD045,Marketing Intern,Social Media Marketing,required,3,3,yes,Social Media
+JD045,Marketing Intern,Canva,nice,1,1,no,
+JD046,UI/UX Design Intern,User Research,required,1,4,yes,User Research
+JD046,UI/UX Design Intern,Design Systems,required,2,4,no,
+JD046,UI/UX Design Intern,Figma,required,3,4,no,
+JD046,UI/UX Design Intern,Prototyping,required,4,4,yes,Prototyping
+JD046,UI/UX Design Intern,Wireframing,nice,1,1,yes,Wireframing
+JD047,Finance Intern,Tally,required,1,4,yes,Tally
+JD047,Finance Intern,Financial Modelling,required,2,4,yes,Financial Modeling
+JD047,Finance Intern,GST,required,3,4,yes,GST
+JD047,Finance Intern,Microsoft Excel,required,4,4,yes,Excel
+JD047,Finance Intern,Accounting,nice,1,1,yes,Accounting
+JD048,Machine Learning Intern,Pandas,required,1,5,yes,Pandas
+JD048,Machine Learning Intern,Python,required,2,5,yes,Python
+JD048,Machine Learning Intern,Machine Learning,required,3,5,yes,ML
+JD048,Machine Learning Intern,SQL,required,4,5,yes,SQL
+JD048,Machine Learning Intern,Statistics,required,5,5,yes,Statistics
+JD048,Machine Learning Intern,PyTorch,nice,1,1,yes,PyTorch
+JD049,Customer Support Intern,Microsoft Excel,required,1,3,no,
+JD049,Customer Support Intern,Customer Support,required,2,3,no,
+JD049,Customer Support Intern,Written English,required,3,3,yes,Written English
+JD049,Customer Support Intern,Zendesk,nice,1,1,yes,Zendesk
+JD050,HR Intern,HR Operations,required,1,3,yes,HR Operations
+JD050,HR Intern,Microsoft Excel,required,2,3,yes,Excel
+JD050,HR Intern,Recruiting,required,3,3,yes,Recruiting
+JD050,HR Intern,Interviewing,nice,1,1,yes,Interviewing

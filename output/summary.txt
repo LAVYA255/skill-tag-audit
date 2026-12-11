@@ -1,0 +1,106 @@
+JDs audited: 50 (all of them; no sampling)
+Skills on list: 54
+
+== TAG PRECISION (are the tags right?) ==
+Tags emitted: 200
+Right (exact or synonym): 172/200 = 86.0%  (95% CI 81-90%)
+Right, exact list name only (strict): 154/200 = 77.0%  (95% CI 71-82%)
+  right via synonym: 18
+Wrong: 28/200 = 14.0%  (95% CI 10-19%)
+  wrong_off_list: 16
+  wrong_not_in_jd: 12
+  wrong_duplicate: 0
+
+== MISSED SKILLS (recall) ==
+Required skills in JDs: 177; missed: 25/177 = 14.1%  (95% CI 10-20%)
+Nice-to-have skills in JDs: 50; missed: 30/50 = 60.0%  (95% CI 46-72%)
+All skills: 227; missed: 55/227 = 24.2%  (95% CI 19-30%)
+If the matcher needs exact list names (synonym tags then match nobody):
+  required effectively missed: 43/177 = 24.3%  (95% CI 19-31%)
+  nice-to-have effectively missed: 30/50 = 60.0%  (95% CI 46-72%)
+
+== PER-JD VIEW ==
+JDs with >=1 wrong tag: 25/50
+JDs missing >=1 required skill: 20/50
+JDs with no wrong tag and no missed required skill: 14/50
+JDs fully clean (also no synonym, no missed nice-to-have): 2/50
+
+== ERROR DETAIL ==
+Wrong tags by tag text:
+  Leadership: 7
+  SAP: 4
+  Teamwork: 3
+  Kubernetes: 3
+  Problem Solving: 3
+  Blockchain: 3
+  Machine Learning: 2
+  Communication: 2
+  Time Management: 1
+Synonym tags:
+  Excel -> Microsoft Excel: 5
+  Node -> Node.js: 4
+  Financial Modeling -> Financial Modelling: 4
+  JS -> JavaScript: 1
+  API -> REST APIs: 1
+  Postgres -> PostgreSQL: 1
+  Social Media -> Social Media Marketing: 1
+  ML -> Machine Learning: 1
+Wrong list-skill tags (not in JD) by company:
+  Kosha Fintech: 3 of its 5 JDs -> JD018 Blockchain, JD030 Blockchain, JD035 Blockchain
+  Lumen Cloud Systems: 3 of its 4 JDs -> JD007 Kubernetes, JD012 Kubernetes, JD025 Kubernetes
+  Nimbus AI Labs: 2 of its 2 JDs -> JD005 Machine Learning, JD041 Machine Learning
+  Orbit Logistics: 4 of its 5 JDs -> JD004 SAP, JD040 SAP, JD044 SAP, JD047 SAP
+  JDs at the other companies: 34, such tags: 0
+Soft-skill tags: 16 tags in 16 JDs (max one per JD)
+JDs missing 0 / 1 / 2 required skills: 30 / 15 / 5
+Missed required skills by skill:
+  Machine Learning: 2
+  Microsoft Excel: 2
+  PostgreSQL: 2
+  Figma: 2
+  React: 1
+  Git: 1
+  Interviewing: 1
+  HR Operations: 1
+  Content Writing: 1
+  Canva: 1
+  Written English: 1
+  HTML: 1
+  GST: 1
+  Accounting: 1
+  Zendesk: 1
+  Power BI: 1
+  REST APIs: 1
+  Copy Editing: 1
+  Copywriting: 1
+  Design Systems: 1
+  Customer Support: 1
+
+Miss rate by role:
+  Backend Developer Intern     required 4/19   nice 3/5
+  Content Writer Intern        required 2/15   nice 2/5
+  Customer Support Intern      required 5/15   nice 1/5
+  Data Analyst Intern          required 1/19   nice 4/5
+  Finance Intern               required 2/18   nice 4/5
+  Frontend Developer Intern    required 2/19   nice 4/5
+  HR Intern                    required 2/15   nice 3/5
+  Machine Learning Intern      required 2/22   nice 2/5
+  Marketing Intern             required 2/18   nice 3/5
+  UI/UX Design Intern          required 3/17   nice 4/5
+
+Required miss rate by number of tags emitted:
+  1 tags (1 JDs): missed 2/3 required
+  2 tags (5 JDs): missed 7/15 required
+  3 tags (14 JDs): missed 9/44 required
+  4+ tags (30 JDs): missed 7/115 required
+
+Required miss rate by position in the required list:
+  first: 7/50
+  middle: 11/77
+  last: 7/50
+
+== SIMULATED FIX: list-and-text validator on the same 50 JDs ==
+Tags kept: 172 (was 200)
+Right: 172/172 = 100.0%  (95% CI 98-100%)  (all kept tags use exact list names)
+Correct tags wrongly dropped by validator: 0 []
+Recall is unchanged by construction: the validator only removes or renames tags.

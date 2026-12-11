@@ -1,0 +1,201 @@
+jd_id,title,model_tag,canonical_skill,verdict,tier_if_right,reason
+JD001,Data Analyst Intern,Statistics,Statistics,right_exact,required,required skill
+JD001,Data Analyst Intern,Microsoft Excel,Microsoft Excel,right_exact,required,required skill
+JD001,Data Analyst Intern,Teamwork,,wrong_off_list,,not on skill list (soft skill)
+JD001,Data Analyst Intern,Python,Python,right_exact,required,required skill
+JD002,Frontend Developer Intern,TypeScript,TypeScript,right_exact,required,required skill
+JD002,Frontend Developer Intern,JavaScript,JavaScript,right_exact,required,required skill
+JD002,Frontend Developer Intern,CSS,CSS,right_exact,required,required skill
+JD003,Backend Developer Intern,REST APIs,REST APIs,right_exact,required,required skill
+JD003,Backend Developer Intern,PostgreSQL,PostgreSQL,right_exact,required,required skill
+JD003,Backend Developer Intern,Node,Node.js,right_synonym,required,required skill; synonym of Node.js
+JD003,Backend Developer Intern,Leadership,,wrong_off_list,,not on skill list (soft skill)
+JD003,Backend Developer Intern,Docker,Docker,right_exact,required,required skill
+JD004,Content Writer Intern,SEO,SEO,right_exact,nice,nice skill
+JD004,Content Writer Intern,WordPress,WordPress,right_exact,required,required skill
+JD004,Content Writer Intern,Research,Research,right_exact,required,required skill
+JD004,Content Writer Intern,Content Writing,Content Writing,right_exact,required,required skill
+JD004,Content Writer Intern,SAP,SAP,wrong_not_in_jd,,on skill list but not asked for in this JD
+JD005,Marketing Intern,Email Marketing,Email Marketing,right_exact,required,required skill
+JD005,Marketing Intern,Google Analytics,Google Analytics,right_exact,required,required skill
+JD005,Marketing Intern,Canva,Canva,right_exact,required,required skill
+JD005,Marketing Intern,Copywriting,Copywriting,right_exact,required,required skill
+JD005,Marketing Intern,Machine Learning,Machine Learning,wrong_not_in_jd,,on skill list but not asked for in this JD
+JD005,Marketing Intern,Social Media Marketing,Social Media Marketing,right_exact,nice,nice skill
+JD006,UI/UX Design Intern,Design Systems,Design Systems,right_exact,required,required skill
+JD006,UI/UX Design Intern,User Research,User Research,right_exact,required,required skill
+JD006,UI/UX Design Intern,Wireframing,Wireframing,right_exact,required,required skill
+JD006,UI/UX Design Intern,Figma,Figma,right_exact,required,required skill
+JD007,Finance Intern,Financial Modeling,Financial Modelling,right_synonym,required,required skill; synonym of Financial Modelling
+JD007,Finance Intern,Accounting,Accounting,right_exact,required,required skill
+JD007,Finance Intern,Microsoft Excel,Microsoft Excel,right_exact,required,required skill
+JD007,Finance Intern,GST,GST,right_exact,required,required skill
+JD007,Finance Intern,Kubernetes,Kubernetes,wrong_not_in_jd,,on skill list but not asked for in this JD
+JD008,Machine Learning Intern,Python,Python,right_exact,required,required skill
+JD008,Machine Learning Intern,Statistics,Statistics,right_exact,required,required skill
+JD008,Machine Learning Intern,SQL,SQL,right_exact,required,required skill
+JD008,Machine Learning Intern,Time Management,,wrong_off_list,,not on skill list (soft skill)
+JD008,Machine Learning Intern,PyTorch,PyTorch,right_exact,required,required skill
+JD009,Customer Support Intern,Zendesk,Zendesk,right_exact,nice,nice skill
+JD009,Customer Support Intern,Customer Support,Customer Support,right_exact,required,required skill
+JD009,Customer Support Intern,Written English,Written English,right_exact,required,required skill
+JD010,HR Intern,Recruiting,Recruiting,right_exact,required,required skill
+JD011,Data Analyst Intern,SQL,SQL,right_exact,required,required skill
+JD011,Data Analyst Intern,Power BI,Power BI,right_exact,required,required skill
+JD011,Data Analyst Intern,Data Cleaning,Data Cleaning,right_exact,required,required skill
+JD011,Data Analyst Intern,Leadership,,wrong_off_list,,not on skill list (soft skill)
+JD011,Data Analyst Intern,Python,Python,right_exact,nice,nice skill
+JD011,Data Analyst Intern,Tableau,Tableau,right_exact,required,required skill
+JD011,Data Analyst Intern,Microsoft Excel,Microsoft Excel,right_exact,required,required skill
+JD012,Frontend Developer Intern,TypeScript,TypeScript,right_exact,required,required skill
+JD012,Frontend Developer Intern,Kubernetes,Kubernetes,wrong_not_in_jd,,on skill list but not asked for in this JD
+JD012,Frontend Developer Intern,CSS,CSS,right_exact,required,required skill
+JD012,Frontend Developer Intern,Git,Git,right_exact,required,required skill
+JD013,Backend Developer Intern,Problem Solving,,wrong_off_list,,not on skill list (soft skill)
+JD013,Backend Developer Intern,Python,Python,right_exact,required,required skill
+JD013,Backend Developer Intern,Node,Node.js,right_synonym,required,required skill; synonym of Node.js
+JD014,Content Writer Intern,Research,Research,right_exact,required,required skill
+JD014,Content Writer Intern,SEO,SEO,right_exact,required,required skill
+JD015,Marketing Intern,Email Marketing,Email Marketing,right_exact,required,required skill
+JD015,Marketing Intern,Copywriting,Copywriting,right_exact,required,required skill
+JD015,Marketing Intern,Leadership,,wrong_off_list,,not on skill list (soft skill)
+JD015,Marketing Intern,Google Analytics,Google Analytics,right_exact,required,required skill
+JD016,UI/UX Design Intern,Prototyping,Prototyping,right_exact,required,required skill
+JD016,UI/UX Design Intern,Design Systems,Design Systems,right_exact,required,required skill
+JD017,Finance Intern,Tally,Tally,right_exact,required,required skill
+JD017,Finance Intern,Accounting,Accounting,right_exact,required,required skill
+JD017,Finance Intern,Financial Modeling,Financial Modelling,right_synonym,required,required skill; synonym of Financial Modelling
+JD018,Machine Learning Intern,Pandas,Pandas,right_exact,required,required skill
+JD018,Machine Learning Intern,SQL,SQL,right_exact,required,required skill
+JD018,Machine Learning Intern,Machine Learning,Machine Learning,right_exact,required,required skill
+JD018,Machine Learning Intern,PyTorch,PyTorch,right_exact,required,required skill
+JD018,Machine Learning Intern,Blockchain,Blockchain,wrong_not_in_jd,,on skill list but not asked for in this JD
+JD019,Customer Support Intern,Microsoft Excel,Microsoft Excel,right_exact,required,required skill
+JD019,Customer Support Intern,Teamwork,,wrong_off_list,,not on skill list (soft skill)
+JD019,Customer Support Intern,Customer Support,Customer Support,right_exact,required,required skill
+JD020,HR Intern,Recruiting,Recruiting,right_exact,required,required skill
+JD020,HR Intern,Interviewing,Interviewing,right_exact,required,required skill
+JD020,HR Intern,Excel,Microsoft Excel,right_synonym,required,required skill; synonym of Microsoft Excel
+JD021,Data Analyst Intern,Tableau,Tableau,right_exact,required,required skill
+JD021,Data Analyst Intern,Data Cleaning,Data Cleaning,right_exact,required,required skill
+JD021,Data Analyst Intern,SQL,SQL,right_exact,required,required skill
+JD021,Data Analyst Intern,Statistics,Statistics,right_exact,required,required skill
+JD022,Frontend Developer Intern,Git,Git,right_exact,nice,nice skill
+JD022,Frontend Developer Intern,React,React,right_exact,required,required skill
+JD022,Frontend Developer Intern,CSS,CSS,right_exact,required,required skill
+JD022,Frontend Developer Intern,TypeScript,TypeScript,right_exact,required,required skill
+JD022,Frontend Developer Intern,JS,JavaScript,right_synonym,required,required skill; synonym of JavaScript
+JD023,Backend Developer Intern,Node,Node.js,right_synonym,required,required skill; synonym of Node.js
+JD023,Backend Developer Intern,Docker,Docker,right_exact,required,required skill
+JD023,Backend Developer Intern,API,REST APIs,right_synonym,required,required skill; synonym of REST APIs
+JD023,Backend Developer Intern,Python,Python,right_exact,required,required skill
+JD023,Backend Developer Intern,PostgreSQL,PostgreSQL,right_exact,nice,nice skill
+JD023,Backend Developer Intern,Communication,,wrong_off_list,,not on skill list (soft skill; word appears in JD)
+JD024,Content Writer Intern,WordPress,WordPress,right_exact,required,required skill
+JD024,Content Writer Intern,Copy Editing,Copy Editing,right_exact,required,required skill
+JD024,Content Writer Intern,SEO,SEO,right_exact,required,required skill
+JD025,Marketing Intern,Email Marketing,Email Marketing,right_exact,required,required skill
+JD025,Marketing Intern,Leadership,,wrong_off_list,,not on skill list (soft skill)
+JD025,Marketing Intern,Google Analytics,Google Analytics,right_exact,required,required skill
+JD025,Marketing Intern,Kubernetes,Kubernetes,wrong_not_in_jd,,on skill list but not asked for in this JD
+JD025,Marketing Intern,Canva,Canva,right_exact,required,required skill
+JD026,UI/UX Design Intern,Leadership,,wrong_off_list,,not on skill list (soft skill)
+JD026,UI/UX Design Intern,Design Systems,Design Systems,right_exact,required,required skill
+JD026,UI/UX Design Intern,Wireframing,Wireframing,right_exact,required,required skill
+JD026,UI/UX Design Intern,Figma,Figma,right_exact,required,required skill
+JD027,Finance Intern,Problem Solving,,wrong_off_list,,not on skill list (soft skill)
+JD027,Finance Intern,Tally,Tally,right_exact,required,required skill
+JD027,Finance Intern,Financial Modeling,Financial Modelling,right_synonym,required,required skill; synonym of Financial Modelling
+JD028,Machine Learning Intern,Pandas,Pandas,right_exact,required,required skill
+JD028,Machine Learning Intern,Python,Python,right_exact,nice,nice skill
+JD028,Machine Learning Intern,PyTorch,PyTorch,right_exact,required,required skill
+JD029,Customer Support Intern,Microsoft Excel,Microsoft Excel,right_exact,required,required skill
+JD029,Customer Support Intern,Written English,Written English,right_exact,required,required skill
+JD029,Customer Support Intern,Customer Support,Customer Support,right_exact,nice,nice skill
+JD030,HR Intern,Excel,Microsoft Excel,right_synonym,required,required skill; synonym of Microsoft Excel
+JD030,HR Intern,Recruiting,Recruiting,right_exact,required,required skill
+JD030,HR Intern,HR Operations,HR Operations,right_exact,required,required skill
+JD030,HR Intern,Blockchain,Blockchain,wrong_not_in_jd,,on skill list but not asked for in this JD
+JD030,HR Intern,Leadership,,wrong_off_list,,not on skill list (soft skill)
+JD031,Data Analyst Intern,Data Cleaning,Data Cleaning,right_exact,required,required skill
+JD031,Data Analyst Intern,Python,Python,right_exact,required,required skill
+JD031,Data Analyst Intern,Communication,,wrong_off_list,,not on skill list (soft skill; word appears in JD)
+JD031,Data Analyst Intern,Excel,Microsoft Excel,right_synonym,required,required skill; synonym of Microsoft Excel
+JD031,Data Analyst Intern,Statistics,Statistics,right_exact,required,required skill
+JD032,Frontend Developer Intern,HTML,HTML,right_exact,required,required skill
+JD032,Frontend Developer Intern,Git,Git,right_exact,required,required skill
+JD032,Frontend Developer Intern,React,React,right_exact,required,required skill
+JD032,Frontend Developer Intern,JavaScript,JavaScript,right_exact,required,required skill
+JD033,Backend Developer Intern,Node.js,Node.js,right_exact,required,required skill
+JD033,Backend Developer Intern,Postgres,PostgreSQL,right_synonym,required,required skill; synonym of PostgreSQL
+JD033,Backend Developer Intern,Python,Python,right_exact,required,required skill
+JD033,Backend Developer Intern,Git,Git,right_exact,required,required skill
+JD034,Content Writer Intern,WordPress,WordPress,right_exact,required,required skill
+JD034,Content Writer Intern,Content Writing,Content Writing,right_exact,required,required skill
+JD034,Content Writer Intern,Research,Research,right_exact,required,required skill
+JD034,Content Writer Intern,SEO,SEO,right_exact,nice,nice skill
+JD035,Marketing Intern,Google Analytics,Google Analytics,right_exact,required,required skill
+JD035,Marketing Intern,Canva,Canva,right_exact,required,required skill
+JD035,Marketing Intern,Blockchain,Blockchain,wrong_not_in_jd,,on skill list but not asked for in this JD
+JD035,Marketing Intern,Email Marketing,Email Marketing,right_exact,required,required skill
+JD035,Marketing Intern,Social Media Marketing,Social Media Marketing,right_exact,nice,nice skill
+JD035,Marketing Intern,Copywriting,Copywriting,right_exact,required,required skill
+JD036,UI/UX Design Intern,Wireframing,Wireframing,right_exact,required,required skill
+JD036,UI/UX Design Intern,Figma,Figma,right_exact,required,required skill
+JD036,UI/UX Design Intern,User Research,User Research,right_exact,required,required skill
+JD037,Finance Intern,Financial Modelling,Financial Modelling,right_exact,required,required skill
+JD037,Finance Intern,Accounting,Accounting,right_exact,required,required skill
+JD037,Finance Intern,Tally,Tally,right_exact,required,required skill
+JD038,Machine Learning Intern,SQL,SQL,right_exact,required,required skill
+JD038,Machine Learning Intern,Python,Python,right_exact,required,required skill
+JD038,Machine Learning Intern,Machine Learning,Machine Learning,right_exact,nice,nice skill
+JD038,Machine Learning Intern,Pandas,Pandas,right_exact,required,required skill
+JD038,Machine Learning Intern,PyTorch,PyTorch,right_exact,required,required skill
+JD038,Machine Learning Intern,Statistics,Statistics,right_exact,required,required skill
+JD039,Customer Support Intern,Zendesk,Zendesk,right_exact,nice,nice skill
+JD039,Customer Support Intern,Written English,Written English,right_exact,required,required skill
+JD039,Customer Support Intern,Microsoft Excel,Microsoft Excel,right_exact,required,required skill
+JD039,Customer Support Intern,Teamwork,,wrong_off_list,,not on skill list (soft skill)
+JD039,Customer Support Intern,Customer Support,Customer Support,right_exact,required,required skill
+JD040,HR Intern,Recruiting,Recruiting,right_exact,required,required skill
+JD040,HR Intern,Microsoft Excel,Microsoft Excel,right_exact,required,required skill
+JD040,HR Intern,Interviewing,Interviewing,right_exact,required,required skill
+JD040,HR Intern,Leadership,,wrong_off_list,,not on skill list (soft skill)
+JD040,HR Intern,SAP,SAP,wrong_not_in_jd,,on skill list but not asked for in this JD
+JD040,HR Intern,HR Operations,HR Operations,right_exact,nice,nice skill
+JD041,Data Analyst Intern,Machine Learning,Machine Learning,wrong_not_in_jd,,on skill list but not asked for in this JD
+JD041,Data Analyst Intern,Data Cleaning,Data Cleaning,right_exact,required,required skill
+JD041,Data Analyst Intern,Microsoft Excel,Microsoft Excel,right_exact,required,required skill
+JD042,Frontend Developer Intern,JavaScript,JavaScript,right_exact,required,required skill
+JD042,Frontend Developer Intern,Git,Git,right_exact,required,required skill
+JD042,Frontend Developer Intern,React,React,right_exact,required,required skill
+JD043,Backend Developer Intern,Node,Node.js,right_synonym,required,required skill; synonym of Node.js
+JD043,Backend Developer Intern,Git,Git,right_exact,nice,nice skill
+JD044,Content Writer Intern,SAP,SAP,wrong_not_in_jd,,on skill list but not asked for in this JD
+JD044,Content Writer Intern,Research,Research,right_exact,nice,nice skill
+JD044,Content Writer Intern,Content Writing,Content Writing,right_exact,required,required skill
+JD044,Content Writer Intern,SEO,SEO,right_exact,required,required skill
+JD045,Marketing Intern,Email Marketing,Email Marketing,right_exact,required,required skill
+JD045,Marketing Intern,Social Media,Social Media Marketing,right_synonym,required,required skill; synonym of Social Media Marketing
+JD046,UI/UX Design Intern,Wireframing,Wireframing,right_exact,nice,nice skill
+JD046,UI/UX Design Intern,Prototyping,Prototyping,right_exact,required,required skill
+JD046,UI/UX Design Intern,User Research,User Research,right_exact,required,required skill
+JD046,UI/UX Design Intern,Problem Solving,,wrong_off_list,,not on skill list (soft skill)
+JD047,Finance Intern,Accounting,Accounting,right_exact,nice,nice skill
+JD047,Finance Intern,Excel,Microsoft Excel,right_synonym,required,required skill; synonym of Microsoft Excel
+JD047,Finance Intern,SAP,SAP,wrong_not_in_jd,,on skill list but not asked for in this JD
+JD047,Finance Intern,Tally,Tally,right_exact,required,required skill
+JD047,Finance Intern,GST,GST,right_exact,required,required skill
+JD047,Finance Intern,Financial Modeling,Financial Modelling,right_synonym,required,required skill; synonym of Financial Modelling
+JD048,Machine Learning Intern,PyTorch,PyTorch,right_exact,nice,nice skill
+JD048,Machine Learning Intern,SQL,SQL,right_exact,required,required skill
+JD048,Machine Learning Intern,Statistics,Statistics,right_exact,required,required skill
+JD048,Machine Learning Intern,Python,Python,right_exact,required,required skill
+JD048,Machine Learning Intern,Pandas,Pandas,right_exact,required,required skill
+JD048,Machine Learning Intern,ML,Machine Learning,right_synonym,required,required skill; synonym of Machine Learning
+JD049,Customer Support Intern,Written English,Written English,right_exact,required,required skill
+JD049,Customer Support Intern,Zendesk,Zendesk,right_exact,nice,nice skill
+JD050,HR Intern,Interviewing,Interviewing,right_exact,nice,nice skill
+JD050,HR Intern,Excel,Microsoft Excel,right_synonym,required,required skill; synonym of Microsoft Excel
+JD050,HR Intern,HR Operations,HR Operations,right_exact,required,required skill
+JD050,HR Intern,Recruiting,Recruiting,right_exact,required,required skill
